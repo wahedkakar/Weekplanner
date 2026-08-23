@@ -1,6 +1,6 @@
 /* Wochenplaner - Offline-Cache.
    Eine Version pro Auslieferung: CACHE hochzählen, wenn die App neu gebaut wird. */
-const CACHE = "wochenplaner-v2";
+const CACHE = "wochenplaner-v3";
 const ASSETS = ["./", "./index.html"];
 
 self.addEventListener("install", (e) => {
